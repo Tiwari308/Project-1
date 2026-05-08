@@ -14,6 +14,7 @@ def run_friendship_calculator():
     name1 = input("Enter first name: ")
     name2 = input("Enter second name: ")
 
+
     score = friendship_score(name1, name2)
 
     print(f"\n {score}")

@@ -10,6 +10,8 @@ print("1. Simple lines ")
 print("2. Vertical flair ")
 print("3. Emoji sandwich ")
 
+
+
 style = input("Enter 1, 2 or 3: ").strip()
 
 def generate_bio(style):

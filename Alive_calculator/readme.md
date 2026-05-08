@@ -4,6 +4,7 @@ How to wrap logic into a function
 Makes code reusable and easier to test
 Separates calculation logic from user interaction
 
+
 2. Use of Constants
 DAYS_IN_YEAR = 365.25
 HOURS_IN_DAY = 24

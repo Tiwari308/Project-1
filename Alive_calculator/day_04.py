@@ -8,6 +8,7 @@ def calculate_minutes(age_years):
     total_hours = total_days * HOURS_IN_DAY
     total_minutes = total_hours * MINUTES_IN_HOUR
 
+
     return round(total_days), round(total_hours), round(total_minutes)
 
 

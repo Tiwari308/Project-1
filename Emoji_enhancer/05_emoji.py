@@ -14,6 +14,7 @@ message = input("Enter your message: ")
 
 updated_words = []
 
+
 # process each word
 for word in message.split():
     cleaned = word.lower().strip(".,!?")

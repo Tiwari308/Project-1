@@ -12,6 +12,7 @@ def encrypt(message, key):
     return result
 
 
+
 def decrypt(message, key):
     return encrypt(message, -key)
 

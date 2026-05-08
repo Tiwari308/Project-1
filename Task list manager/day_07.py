@@ -13,6 +13,7 @@ def load_tasks():
     return tasks
 
 
+
 def save_tasks(tasks):
     with open(TASK_FILE, "w", encoding="utf-8") as f:
         for task in tasks:
